@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>王菲 - 假期練唱</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead">
+        <p class="artist">王菲</p>
+        <h1>假期</h1>
+        <p class="purpose">逐句練唱</p>
+      </header>
+
+      <section class="practice" aria-label="練唱播放器">
+        <audio id="player" controls preload="none"></audio>
+        <p id="status" class="status" role="status">載入歌詞中...</p>
+      </section>
+
+      <ol id="lyrics" class="lyrics" aria-label="假期逐句歌詞"></ol>
+    </main>
+
+    <template id="line-template">
+      <li class="lyric-line">
+        <button class="line-button" type="button">
+          <span class="line-main"></span>
+          <span class="line-jyutping"></span>
+          <span class="line-meta"></span>
+        </button>
+      </li>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>

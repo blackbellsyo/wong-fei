@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>假期 timing review</title>
+    <link rel="stylesheet" href="timing.css">
+  </head>
+  <body>
+    <main class="timing-shell">
+      <header class="tool-header">
+        <div>
+          <p class="eyebrow">王菲 / 假期</p>
+          <h1>逐句時間校正</h1>
+        </div>
+        <div class="header-actions">
+          <button id="exportCsv" type="button">匯出 CSV</button>
+          <button id="exportJson" type="button">匯出 JSON</button>
+        </div>
+      </header>
+
+      <section class="audio-strip">
+        <audio id="song" controls preload="metadata" src="audio/holiday-full.wav"></audio>
+        <p id="status" role="status">載入 timing draft...</p>
+      </section>
+
+      <section class="workspace" aria-label="timing workspace">
+        <aside class="line-list" aria-label="全部句子">
+          <ol id="lineList"></ol>
+        </aside>
+
+        <section class="review-panel" aria-label="目前句子">
+          <div class="current-meta">
+            <span id="currentIndex"></span>
+            <span id="currentConfidence"></span>
+            <span id="currentMethod"></span>
+          </div>
+          <h2 id="currentText">尚未載入</h2>
+          <p id="currentJyutping"></p>
+
+          <div class="time-grid">
+            <label>
+              Start
+              <input id="startInput" inputmode="decimal" type="number" step="0.01" min="0">
+            </label>
+            <label>
+              End
+              <input id="endInput" inputmode="decimal" type="number" step="0.01" min="0">
+            </label>
+            <button id="markStart" type="button">標記 Start</button>
+            <button id="markEnd" type="button">標記 End</button>
+          </div>
+
+          <div class="controls" aria-label="校正控制">
+            <button id="prevLine" type="button">上一句</button>
+            <button id="previewLine" type="button">預聽</button>
+            <button id="replayLine" type="button">重播</button>
+            <button id="acceptLine" type="button">接受</button>
+            <button id="nextLine" type="button">下一句</button>
+          </div>
+
+          <div class="nudges" aria-label="微調">
+            <button data-target="start" data-delta="-0.10" type="button">Start -0.1</button>
+            <button data-target="start" data-delta="0.10" type="button">Start +0.1</button>
+            <button data-target="end" data-delta="-0.10" type="button">End -0.1</button>
+            <button data-target="end" data-delta="0.10" type="button">End +0.1</button>
+          </div>
+
+          <p id="lineNote" class="line-note"></p>
+        </section>
+      </section>
+    </main>
+
+    <script src="timing.js"></script>
+  </body>
+</html>
