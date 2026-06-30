@@ -1,0 +1,431 @@
+{
+  "vowels": [
+    {
+      "jyutping": "aa",
+      "exampleText": "沙",
+      "exampleJyutping": "saa1",
+      "audio": "audio/reference/vowel-aa-saa1.wav"
+    },
+    {
+      "jyutping": "a",
+      "exampleText": "新",
+      "exampleJyutping": "san1",
+      "audio": "audio/reference/vowel-a-san1.wav"
+    },
+    {
+      "jyutping": "e",
+      "exampleText": "些",
+      "exampleJyutping": "se1",
+      "audio": "audio/reference/vowel-e-se1.wav"
+    },
+    {
+      "jyutping": "e",
+      "exampleText": "四",
+      "exampleJyutping": "sei3",
+      "audio": "audio/reference/vowel-e-sei3.wav"
+    },
+    {
+      "jyutping": "i",
+      "exampleText": "詩",
+      "exampleJyutping": "si1",
+      "audio": "audio/reference/vowel-i-si1.wav"
+    },
+    {
+      "jyutping": "i",
+      "exampleText": "星",
+      "exampleJyutping": "sing1",
+      "audio": "audio/reference/vowel-i-sing1.wav"
+    },
+    {
+      "jyutping": "i",
+      "exampleText": "識",
+      "exampleJyutping": "sik1",
+      "audio": "audio/reference/vowel-i-sik1.wav"
+    },
+    {
+      "jyutping": "o",
+      "exampleText": "疏",
+      "exampleJyutping": "so1",
+      "audio": "audio/reference/vowel-o-so1.wav"
+    },
+    {
+      "jyutping": "o",
+      "exampleText": "蘇",
+      "exampleJyutping": "sou1",
+      "audio": "audio/reference/vowel-o-sou1.wav"
+    },
+    {
+      "jyutping": "u",
+      "exampleText": "夫",
+      "exampleJyutping": "fu1",
+      "audio": "audio/reference/vowel-u-fu1.wav"
+    },
+    {
+      "jyutping": "u",
+      "exampleText": "風",
+      "exampleJyutping": "fung1",
+      "audio": "audio/reference/vowel-u-fung1.wav"
+    },
+    {
+      "jyutping": "u",
+      "exampleText": "福",
+      "exampleJyutping": "fuk1",
+      "audio": "audio/reference/vowel-u-fuk1.wav"
+    },
+    {
+      "jyutping": "oe",
+      "exampleText": "鋸",
+      "exampleJyutping": "goe3",
+      "audio": "audio/reference/vowel-oe-goe3.wav"
+    },
+    {
+      "jyutping": "eo",
+      "exampleText": "詢",
+      "exampleJyutping": "seon1",
+      "audio": "audio/reference/vowel-eo-seon1.wav"
+    },
+    {
+      "jyutping": "yu",
+      "exampleText": "書",
+      "exampleJyutping": "syu1",
+      "audio": "audio/reference/vowel-yu-syu1.wav"
+    }
+  ],
+  "lyricWords": [
+    {
+      "family": "eo",
+      "wordText": "心裡",
+      "wordJyutping": "sam1 leoi5",
+      "sourceLine": "line-001",
+      "audio": "audio/reference/word-eo-sam1-leoi5.wav"
+    },
+    {
+      "family": "eo",
+      "wordText": "隨時",
+      "wordJyutping": "ceoi4 si4",
+      "sourceLine": "line-003",
+      "audio": "audio/reference/word-eo-ceoi4-si4.wav"
+    },
+    {
+      "family": "eo",
+      "wordText": "旅程",
+      "wordJyutping": "leoi5 cing4",
+      "sourceLine": "line-003",
+      "audio": "audio/reference/word-eo-leoi5-cing4.wav"
+    },
+    {
+      "family": "eo",
+      "wordText": "歲月",
+      "wordJyutping": "seoi3 jyut6",
+      "sourceLine": "line-005",
+      "audio": "audio/reference/word-eo-seoi3-jyut6.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "就像",
+      "wordJyutping": "zau6 zoeng6",
+      "sourceLine": "line-006",
+      "audio": "audio/reference/word-oe-zau6-zoeng6.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "上學",
+      "wordJyutping": "soeng56 hok6",
+      "sourceLine": "line-008",
+      "audio": "audio/reference/word-oe-soeng56-hok6.wav"
+    },
+    {
+      "family": "eo",
+      "wordText": "耗盡",
+      "wordJyutping": "hou3 zeon6",
+      "sourceLine": "line-009",
+      "audio": "audio/reference/word-eo-hou3-zeon6.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "將會",
+      "wordJyutping": "zoeng1 wui5",
+      "sourceLine": "line-009",
+      "audio": "audio/reference/word-oe-zoeng1-wui5.wav"
+    },
+    {
+      "family": "eo",
+      "wordText": "停頓",
+      "wordJyutping": "ting4 deon6",
+      "sourceLine": "line-009",
+      "audio": "audio/reference/word-eo-ting4-deon6.wav"
+    },
+    {
+      "family": "oe+eo",
+      "wordText": "盡量",
+      "wordJyutping": "zeon6 loeng4/loeng6",
+      "sourceLine": "line-010",
+      "audio": "audio/reference/word-oe-eo-zeon6-loeng4-loeng6.wav"
+    },
+    {
+      "family": "eo",
+      "wordText": "須要",
+      "wordJyutping": "seoi1 jiu3",
+      "sourceLine": "line-011",
+      "audio": "audio/reference/word-eo-seoi1-jiu3.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "讓",
+      "wordJyutping": "joeng6",
+      "sourceLine": "line-016",
+      "audio": "audio/reference/word-oe-joeng6.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "若",
+      "wordJyutping": "joek6",
+      "sourceLine": "line-017",
+      "audio": "audio/reference/word-oe-joek6.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "比不上",
+      "wordJyutping": "bei2 bat1 soeng56",
+      "sourceLine": "line-025",
+      "audio": "audio/reference/word-oe-bei2-bat1-soeng56.wav"
+    },
+    {
+      "family": "oe",
+      "wordText": "愛上",
+      "wordJyutping": "oi3 soeng56",
+      "sourceLine": "line-029",
+      "audio": "audio/reference/word-oe-oi3-soeng56.wav"
+    }
+  ],
+  "initialWords": [
+    {
+      "initial": "z",
+      "wordText": "鐘擺",
+      "wordJyutping": "zung1 baai2",
+      "sourceLine": "line-001",
+      "audio": "audio/reference/initial-z-zung1-baai2.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "在這",
+      "wordJyutping": "zoi6 ze5",
+      "sourceLine": "line-001",
+      "audio": "audio/reference/initial-z-zoi6-ze5.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "早知",
+      "wordJyutping": "zou2 zi1",
+      "sourceLine": "line-004",
+      "audio": "audio/reference/initial-z-zou2-zi1.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "告終",
+      "wordJyutping": "gou3 zung1",
+      "sourceLine": "line-005",
+      "audio": "audio/reference/initial-z-gou3-zung1.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "就像",
+      "wordJyutping": "zau6 zoeng6",
+      "sourceLine": "line-006",
+      "audio": "audio/reference/initial-z-zau6-zoeng6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "靜待",
+      "wordJyutping": "zing6 doi6",
+      "sourceLine": "line-007",
+      "audio": "audio/reference/initial-z-zing6-doi6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "鐘聲",
+      "wordJyutping": "zung1 sing1/seng1",
+      "sourceLine": "line-008",
+      "audio": "audio/reference/initial-z-zung1-sing1-seng1.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "耗盡",
+      "wordJyutping": "hou3 zeon6",
+      "sourceLine": "line-009",
+      "audio": "audio/reference/initial-z-hou3-zeon6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "將會",
+      "wordJyutping": "zoeng1 wui5",
+      "sourceLine": "line-009",
+      "audio": "audio/reference/initial-z-zoeng1-wui5.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "轉眼",
+      "wordJyutping": "zyun2/zyun3 ngaan5",
+      "sourceLine": "line-009",
+      "audio": "audio/reference/initial-z-zyun2-zyun3-ngaan5.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "現在",
+      "wordJyutping": "jin6 zoi6",
+      "sourceLine": "line-010",
+      "audio": "audio/reference/initial-z-jin6-zoi6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "盡量",
+      "wordJyutping": "zeon6 loeng4/loeng6",
+      "sourceLine": "line-010",
+      "audio": "audio/reference/initial-z-zeon6-loeng4-loeng6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "始終",
+      "wordJyutping": "ci2 zung1",
+      "sourceLine": "line-011",
+      "audio": "audio/reference/initial-z-ci2-zung1.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "節目",
+      "wordJyutping": "zit3 muk6",
+      "sourceLine": "line-016",
+      "audio": "audio/reference/initial-z-zit3-muk6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "延續",
+      "wordJyutping": "jin4 zuk6",
+      "sourceLine": "line-016",
+      "audio": "audio/reference/initial-z-jin4-zuk6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "總算",
+      "wordJyutping": "zung2 syun3",
+      "sourceLine": "line-019",
+      "audio": "audio/reference/initial-z-zung2-syun3.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "超重",
+      "wordJyutping": "ciu1 cung45/zung6",
+      "sourceLine": "line-021",
+      "audio": "audio/reference/initial-z-ciu1-cung45-zung6.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "倒數中",
+      "wordJyutping": "dou2/dou3 sou2/sou3 zung1",
+      "sourceLine": "line-023",
+      "audio": "audio/reference/initial-z-dou2-dou3-sou2-sou3-zung1.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "這世界",
+      "wordJyutping": "ze5 sai3 gaai3",
+      "sourceLine": "line-024",
+      "audio": "audio/reference/initial-z-ze5-sai3-gaai3.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "這個",
+      "wordJyutping": "ze5 go3",
+      "sourceLine": "line-025",
+      "audio": "audio/reference/initial-z-ze5-go3.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "當作",
+      "wordJyutping": "dong13 zok3",
+      "sourceLine": "line-027",
+      "audio": "audio/reference/initial-z-dong13-zok3.wav"
+    },
+    {
+      "initial": "z",
+      "wordText": "中的",
+      "wordJyutping": "zung1 dik1",
+      "sourceLine": "line-028",
+      "audio": "audio/reference/initial-z-zung1-dik1.wav"
+    }
+  ],
+  "tones": [
+    {
+      "toneClass": "陰平",
+      "toneValue": "53/55",
+      "jyutpingTone": "1",
+      "exampleText": "分",
+      "exampleJyutping": "fan1",
+      "audio": "audio/reference/tone-1-fan1.wav"
+    },
+    {
+      "toneClass": "陰上",
+      "toneValue": "35",
+      "jyutpingTone": "2",
+      "exampleText": "粉",
+      "exampleJyutping": "fan2",
+      "audio": "audio/reference/tone-2-fan2.wav"
+    },
+    {
+      "toneClass": "陰去",
+      "toneValue": "33",
+      "jyutpingTone": "3",
+      "exampleText": "訓",
+      "exampleJyutping": "fan3",
+      "audio": "audio/reference/tone-3-fan3.wav"
+    },
+    {
+      "toneClass": "陽平",
+      "toneValue": "21",
+      "jyutpingTone": "4",
+      "exampleText": "焚",
+      "exampleJyutping": "fan4",
+      "audio": "audio/reference/tone-4-fan4.wav"
+    },
+    {
+      "toneClass": "陽上",
+      "toneValue": "13",
+      "jyutpingTone": "5",
+      "exampleText": "奮",
+      "exampleJyutping": "fan5",
+      "audio": "audio/reference/tone-5-fan5.wav"
+    },
+    {
+      "toneClass": "陽去",
+      "toneValue": "22",
+      "jyutpingTone": "6",
+      "exampleText": "份",
+      "exampleJyutping": "fan6",
+      "audio": "audio/reference/tone-6-fan6.wav"
+    },
+    {
+      "toneClass": "上陰入",
+      "toneValue": "5",
+      "jyutpingTone": "1",
+      "exampleText": "忽",
+      "exampleJyutping": "fat1",
+      "audio": "audio/reference/tone-7-fat1.wav"
+    },
+    {
+      "toneClass": "下陰入",
+      "toneValue": "3",
+      "jyutpingTone": "3",
+      "exampleText": "發",
+      "exampleJyutping": "faat3",
+      "audio": "audio/reference/tone-8-faat3.wav"
+    },
+    {
+      "toneClass": "陽入",
+      "toneValue": "2",
+      "jyutpingTone": "6",
+      "exampleText": "佛",
+      "exampleJyutping": "fat6",
+      "audio": "audio/reference/tone-9-fat6.wav"
+    }
+  ]
+}

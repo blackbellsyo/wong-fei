@@ -4,7 +4,7 @@
   "type": "array",
   "items": {
     "type": "object",
-    "required": ["id", "text", "jyutping", "start", "end", "audio"],
+    "required": ["id", "text", "jyutping", "start", "end", "audio", "spokenAudio"],
     "additionalProperties": false,
     "properties": {
       "id": {
@@ -27,6 +27,10 @@
       "audio": {
         "type": "string",
         "pattern": "^audio/[^/]+\\.wav$"
+      },
+      "spokenAudio": {
+        "type": "string",
+        "pattern": "^audio/spoken/[^/]+\\.wav$"
       }
     }
   }

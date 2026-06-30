@@ -68,6 +68,25 @@ audio {
   width: 100%;
 }
 
+.reference-toggle {
+  justify-self: start;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.reference-toggle:focus-visible,
+.reference-tab:focus-visible,
+.reference-example:focus-visible,
+.line-jyutping-button:focus-visible {
+  outline: 2px solid var(--active);
+  outline-offset: 3px;
+}
+
 .status {
   min-height: 1.5rem;
   margin: 0;
@@ -80,6 +99,127 @@ audio {
 
 .status[data-mode="error"] {
   color: var(--error);
+}
+
+.reference-panel {
+  max-height: 54vh;
+  margin: 18px 0 0;
+  overflow: auto;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.reference-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  gap: 8px;
+  padding: 12px 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.reference-tab {
+  min-height: 38px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.reference-tab.active {
+  background: var(--active);
+  border-color: var(--active);
+  color: var(--bg);
+}
+
+.reference-table-wrap {
+  overflow-x: auto;
+}
+
+.reference-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+}
+
+.reference-table th,
+.reference-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.reference-table th {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.reference-example {
+  min-width: 44px;
+  min-height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--active-bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.lyric-word-practice {
+  padding: 18px 0 20px;
+  border-top: 1px solid var(--line);
+}
+
+.lyric-word-practice h2 {
+  margin: 0 0 14px;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.lyric-word-group {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.lyric-word-group h3 {
+  margin: 8px 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.lyric-word-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.lyric-word-item {
+  display: grid;
+  gap: 5px;
+  align-content: start;
+  min-height: 72px;
+}
+
+.lyric-word-button {
+  justify-self: start;
+}
+
+.lyric-word-jyutping {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.35;
 }
 
 .lyrics {
@@ -99,8 +239,8 @@ audio {
   grid-template-columns: 1fr;
   gap: 6px;
   width: 100%;
-  min-height: 96px;
-  padding: 18px 0;
+  min-height: 70px;
+  padding: 18px 0 6px;
   border: 0;
   background: transparent;
   color: inherit;
@@ -122,6 +262,10 @@ audio {
   padding-right: 14px;
 }
 
+.lyric-line.active .line-jyutping-button {
+  margin-left: 14px;
+}
+
 .lyric-line.error {
   color: var(--error);
 }
@@ -137,6 +281,30 @@ audio {
   line-height: 1.4;
 }
 
+.line-jyutping-button {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 38px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.line-jyutping-button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.line-jyutping-button:not(:disabled):hover .line-jyutping,
+.reference-example:hover {
+  color: var(--active);
+}
+
 .line-meta {
   color: var(--muted);
   font-size: 0.8rem;
@@ -149,6 +317,22 @@ audio {
   }
 
   .line-button {
-    min-height: 88px;
+    min-height: 64px;
+  }
+
+  .reference-panel {
+    max-height: 48vh;
+  }
+
+  .reference-table {
+    min-width: 460px;
+  }
+
+  .lyric-word-group {
+    grid-template-columns: 1fr;
+  }
+
+  .lyric-word-list {
+    grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
   }
 }

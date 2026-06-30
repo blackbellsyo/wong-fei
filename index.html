@@ -16,7 +16,83 @@
 
       <section class="practice" aria-label="練唱播放器">
         <audio id="player" controls preload="none"></audio>
+        <button
+          id="referenceToggle"
+          class="reference-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="referencePanel"
+        >
+          粵拼查詢
+        </button>
         <p id="status" class="status" role="status">載入歌詞中...</p>
+      </section>
+
+      <section id="referencePanel" class="reference-panel" aria-label="粵拼查詢" hidden>
+        <div class="reference-tabs" role="tablist" aria-label="粵拼查詢表">
+          <button
+            id="vowelsTab"
+            class="reference-tab active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="vowelsPanel"
+          >
+            韻母
+          </button>
+          <button
+            id="tonesTab"
+            class="reference-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tonesPanel"
+          >
+            聲調
+          </button>
+          <button
+            id="initialsTab"
+            class="reference-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="initialsPanel"
+          >
+            聲母
+          </button>
+        </div>
+
+        <div id="vowelsPanel" class="reference-table-wrap" role="tabpanel" aria-labelledby="vowelsTab">
+          <table class="reference-table">
+            <thead>
+              <tr>
+                <th scope="col">粵拼韻母</th>
+                <th scope="col">中文例字</th>
+                <th scope="col">例字粵拼</th>
+              </tr>
+            </thead>
+            <tbody id="vowelsBody"></tbody>
+          </table>
+        </div>
+
+        <div id="tonesPanel" class="reference-table-wrap" role="tabpanel" aria-labelledby="tonesTab" hidden>
+          <table class="reference-table">
+            <thead>
+              <tr>
+                <th scope="col">調類</th>
+                <th scope="col">調值</th>
+                <th scope="col">粵拼</th>
+                <th scope="col">中文例字</th>
+                <th scope="col">例字粵拼</th>
+              </tr>
+            </thead>
+            <tbody id="tonesBody"></tbody>
+          </table>
+        </div>
+
+        <div id="initialsPanel" class="reference-table-wrap" role="tabpanel" aria-labelledby="initialsTab" hidden>
+          <section id="initialsPractice" class="lyric-word-practice initial-practice" aria-label="z 聲母詞組練習"></section>
+        </div>
       </section>
 
       <ol id="lyrics" class="lyrics" aria-label="假期逐句歌詞"></ol>
@@ -26,8 +102,10 @@
       <li class="lyric-line">
         <button class="line-button" type="button">
           <span class="line-main"></span>
-          <span class="line-jyutping"></span>
           <span class="line-meta"></span>
+        </button>
+        <button class="line-jyutping-button" type="button">
+          <span class="line-jyutping"></span>
         </button>
       </li>
     </template>
